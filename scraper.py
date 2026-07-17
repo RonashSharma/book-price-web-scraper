@@ -13,7 +13,7 @@ def scrape_books(url):
         response = requests.get(url)
 
         if response.status_code != 200:
-            print("Failed to retrieve the webpage.")
+            print("Failed to retrieve the specified webpage.")
             break
 
         response.encoding = response.apparent_encoding
